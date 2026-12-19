@@ -1,0 +1,145 @@
+/* @import "tailwindcss";
+
+:root {
+  --color-sage: #87A96B;
+  --color-walnut: #5A3E2B;
+  --color-walnut-dark: #aa6231;
+  --color-amber-glow: #D5851F;
+  --color-bg-cream: #FDFBF7;
+}
+
+body {
+  background-color: var(--color-bg-cream);
+  color: var(--color-walnut-dark);
+}
+
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 4s linear infinite;
+} */
+
+/* 
+@import "tailwindcss";
+
+:root {
+  --color-green: #009B4D;
+  --color-green-dark: #007A3D;
+  --color-tangerine: #FFCC00;
+  --color-ivory: #FAF5E9;
+  --color-surface: #FFFFFF;
+  --color-ink: #112A1E;
+  --color-muted-text: #4B6356;
+  --color-border: #E2DEC9;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 4s linear infinite;
+} */
+
+
+
+/* @import "tailwindcss";
+
+:root {
+
+  --color-blue: #002349;
+  --color-blue-light: #0A3463;
+  --color-gold: #957C3D;
+  --color-gold-soft: #FBF8F1;
+
+  --color-ivory: #FAF5E9;
+  --color-surface: #FFFFFF;
+  --color-ink: #002349;
+  --color-muted-text: #475569;
+  --color-border: #DFD8C8;
+  --color-green: #009B4D;
+  --color-tangerine: #FFCC00;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 4s linear infinite;
+} */
+
+
+
+@import "tailwindcss";
+
+:root {
+  --color-blue: #002349;
+  --color-blue-light: #0A3463;
+  --color-gold: #957C3D;
+  --color-gold-soft: #FBF8F1;
+
+  --color-ivory: #FAF5E9;
+  --color-surface: #FFFFFF;
+  --color-ink: #002349;
+  --color-muted-text: #475569;
+  --color-border: #DFD8C8;
+  --color-green: #009B4D;
+  --color-tangerine: #FFCC00;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+
+section[id],
+div[id] {
+  scroll-margin-top: 96px;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 4s linear infinite;
+}
